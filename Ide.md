@@ -1,0 +1,1 @@
+Med Check-in™ så kan läraren starta en lektion och se hur många elever som har "checkat in". Check-in™ kommer att ha ett bestämt nätverk som det fungerar på t.ex. ITG-Elev för elever och ITG-GotPers för lärare. Detta är till för att elever inte ska kunna skolka från lektioner.
