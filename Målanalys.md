@@ -1,1 +1,1 @@
-Check-in™ är inriktad på att bli använd av lärare och elever. 
+Check-in™ är inriktad på att bli använd av lärare och elever. Check-in™ kommer att innehålla funktioner som kommer att underlätta studielivet för elever. Appen kommer också att hjälpa till lärarna med sin planering inför lektioner och möten.
