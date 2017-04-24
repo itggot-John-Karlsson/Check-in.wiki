@@ -12,4 +12,4 @@ Hugo går på år två i Gymnasiet men blir ofta sjuk så han måste anmäla sin
 Skolan som Håkan jobbar på började använda Check-in så Håkan använder då den här tjänsten för att ta närvaro i början av lektionen genom att generera fram en QR kod som genereras på Håkans datorskärm när han trycker på Start knappen så genereras fram en QR kod som han skriver upp på tavlan inför hela klassen. När hela klassen har skrivit in QR koden på sin Check-in app så ser Håkan hur många som inte är närvarande och det skrivs in på på deras schoolsoft.
 
 2.
-Hugo ligger sjuk i sin säng och han hade tänkt att anmäla sin frånvaro och för att göra detta så tar han hjälp av Check-in. Hugo loggar in på Check-in och går in på sidnav och trycker på "Mitt Schema" tabben. När Hugo är inne på "Mitt Schema"  så trycker han på sina lektioner som han inte kan komma till och på pop-up fönstret och skriver en kommentar och checkar "absent" boxen. 
+Hugo är osäker på när matten börjar så han tar upp Check-in appen och går till "Schedule" tabben, där han ser när matten börjar.
